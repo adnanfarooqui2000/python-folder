@@ -1,0 +1,1 @@
+# Q3. What is the average total sales across all transactions?
